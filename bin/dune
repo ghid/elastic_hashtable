@@ -1,0 +1,4 @@
+(executable
+ (public_name elastic_hashtbl)
+ (name main)
+ (libraries elastic_hashtbl))
